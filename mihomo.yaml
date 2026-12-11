@@ -31,7 +31,6 @@ tun:
     - "tcp://any:53"
   auto-route: true
   auto-detect-interface: true
-  disable-icmp-forwarding: true
 
 dns:
   enable: true
