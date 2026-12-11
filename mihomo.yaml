@@ -26,7 +26,6 @@ profile:
 
 tun:
   enable: true
-  stack: mips
   dns-hijack:
     - "udp://any:53"
     - "tcp://any:53"
