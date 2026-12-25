@@ -124,11 +124,11 @@ rule-providers:
   gfw:
     <<: *domain
     path: ./rule_providers/gfw.mrs
-    url: "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/gfw.mrs"
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs"
   china-list:
     <<: *domain
     path: ./rule_providers/china-list.mrs
-    url: "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs"
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
   cn:
     <<: *domain
     path: ./rule_providers/cn.mrs
