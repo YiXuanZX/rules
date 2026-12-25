@@ -45,7 +45,7 @@
       {"rule_set":["telegram","ip-telegram"],"outbound":"tg"},
       {"rule_set":["github","twitter","youtube","google","gfw"],"outbound":"proxy"},
       {"ip_is_private":true,"rule_set":["private","cn"],"outbound":"direct"},
-      {"network":"tcp","action":"resolve","match_only":true},
+      {"network":"tcp","action":"resolve","route_only":true},
       {"rule_set":"ip-cn","outbound":"direct"}
     ],
     "rule_set": [
